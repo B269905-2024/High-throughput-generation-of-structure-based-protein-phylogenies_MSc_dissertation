@@ -1,0 +1,6 @@
+name: fatcat
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+prefix: /exports/eddie/scratch/sxxxxxx/envs/fatcat
